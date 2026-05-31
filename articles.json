@@ -1,0 +1,3502 @@
+[
+  {
+    "id": 1,
+    "title": "Mathematics Learning Guide 1",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 1."
+  },
+  {
+    "id": 2,
+    "title": "Science Learning Guide 2",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 2."
+  },
+  {
+    "id": 3,
+    "title": "Physics Learning Guide 3",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 3."
+  },
+  {
+    "id": 4,
+    "title": "Chemistry Learning Guide 4",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 4."
+  },
+  {
+    "id": 5,
+    "title": "Biology Learning Guide 5",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 5."
+  },
+  {
+    "id": 6,
+    "title": "English Learning Guide 6",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 6."
+  },
+  {
+    "id": 7,
+    "title": "History Learning Guide 7",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 7."
+  },
+  {
+    "id": 8,
+    "title": "Geography Learning Guide 8",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 8."
+  },
+  {
+    "id": 9,
+    "title": "Computer Science Learning Guide 9",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 9."
+  },
+  {
+    "id": 10,
+    "title": "Career Learning Guide 10",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 10."
+  },
+  {
+    "id": 11,
+    "title": "Mathematics Learning Guide 11",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 11."
+  },
+  {
+    "id": 12,
+    "title": "Science Learning Guide 12",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 12."
+  },
+  {
+    "id": 13,
+    "title": "Physics Learning Guide 13",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 13."
+  },
+  {
+    "id": 14,
+    "title": "Chemistry Learning Guide 14",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 14."
+  },
+  {
+    "id": 15,
+    "title": "Biology Learning Guide 15",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 15."
+  },
+  {
+    "id": 16,
+    "title": "English Learning Guide 16",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 16."
+  },
+  {
+    "id": 17,
+    "title": "History Learning Guide 17",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 17."
+  },
+  {
+    "id": 18,
+    "title": "Geography Learning Guide 18",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 18."
+  },
+  {
+    "id": 19,
+    "title": "Computer Science Learning Guide 19",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 19."
+  },
+  {
+    "id": 20,
+    "title": "Career Learning Guide 20",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 20."
+  },
+  {
+    "id": 21,
+    "title": "Mathematics Learning Guide 21",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 21."
+  },
+  {
+    "id": 22,
+    "title": "Science Learning Guide 22",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 22."
+  },
+  {
+    "id": 23,
+    "title": "Physics Learning Guide 23",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 23."
+  },
+  {
+    "id": 24,
+    "title": "Chemistry Learning Guide 24",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 24."
+  },
+  {
+    "id": 25,
+    "title": "Biology Learning Guide 25",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 25."
+  },
+  {
+    "id": 26,
+    "title": "English Learning Guide 26",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 26."
+  },
+  {
+    "id": 27,
+    "title": "History Learning Guide 27",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 27."
+  },
+  {
+    "id": 28,
+    "title": "Geography Learning Guide 28",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 28."
+  },
+  {
+    "id": 29,
+    "title": "Computer Science Learning Guide 29",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 29."
+  },
+  {
+    "id": 30,
+    "title": "Career Learning Guide 30",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 30."
+  },
+  {
+    "id": 31,
+    "title": "Mathematics Learning Guide 31",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 31."
+  },
+  {
+    "id": 32,
+    "title": "Science Learning Guide 32",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 32."
+  },
+  {
+    "id": 33,
+    "title": "Physics Learning Guide 33",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 33."
+  },
+  {
+    "id": 34,
+    "title": "Chemistry Learning Guide 34",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 34."
+  },
+  {
+    "id": 35,
+    "title": "Biology Learning Guide 35",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 35."
+  },
+  {
+    "id": 36,
+    "title": "English Learning Guide 36",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 36."
+  },
+  {
+    "id": 37,
+    "title": "History Learning Guide 37",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 37."
+  },
+  {
+    "id": 38,
+    "title": "Geography Learning Guide 38",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 38."
+  },
+  {
+    "id": 39,
+    "title": "Computer Science Learning Guide 39",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 39."
+  },
+  {
+    "id": 40,
+    "title": "Career Learning Guide 40",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 40."
+  },
+  {
+    "id": 41,
+    "title": "Mathematics Learning Guide 41",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 41."
+  },
+  {
+    "id": 42,
+    "title": "Science Learning Guide 42",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 42."
+  },
+  {
+    "id": 43,
+    "title": "Physics Learning Guide 43",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 43."
+  },
+  {
+    "id": 44,
+    "title": "Chemistry Learning Guide 44",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 44."
+  },
+  {
+    "id": 45,
+    "title": "Biology Learning Guide 45",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 45."
+  },
+  {
+    "id": 46,
+    "title": "English Learning Guide 46",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 46."
+  },
+  {
+    "id": 47,
+    "title": "History Learning Guide 47",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 47."
+  },
+  {
+    "id": 48,
+    "title": "Geography Learning Guide 48",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 48."
+  },
+  {
+    "id": 49,
+    "title": "Computer Science Learning Guide 49",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 49."
+  },
+  {
+    "id": 50,
+    "title": "Career Learning Guide 50",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 50."
+  },
+  {
+    "id": 51,
+    "title": "Mathematics Learning Guide 51",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 51."
+  },
+  {
+    "id": 52,
+    "title": "Science Learning Guide 52",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 52."
+  },
+  {
+    "id": 53,
+    "title": "Physics Learning Guide 53",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 53."
+  },
+  {
+    "id": 54,
+    "title": "Chemistry Learning Guide 54",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 54."
+  },
+  {
+    "id": 55,
+    "title": "Biology Learning Guide 55",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 55."
+  },
+  {
+    "id": 56,
+    "title": "English Learning Guide 56",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 56."
+  },
+  {
+    "id": 57,
+    "title": "History Learning Guide 57",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 57."
+  },
+  {
+    "id": 58,
+    "title": "Geography Learning Guide 58",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 58."
+  },
+  {
+    "id": 59,
+    "title": "Computer Science Learning Guide 59",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 59."
+  },
+  {
+    "id": 60,
+    "title": "Career Learning Guide 60",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 60."
+  },
+  {
+    "id": 61,
+    "title": "Mathematics Learning Guide 61",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 61."
+  },
+  {
+    "id": 62,
+    "title": "Science Learning Guide 62",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 62."
+  },
+  {
+    "id": 63,
+    "title": "Physics Learning Guide 63",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 63."
+  },
+  {
+    "id": 64,
+    "title": "Chemistry Learning Guide 64",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 64."
+  },
+  {
+    "id": 65,
+    "title": "Biology Learning Guide 65",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 65."
+  },
+  {
+    "id": 66,
+    "title": "English Learning Guide 66",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 66."
+  },
+  {
+    "id": 67,
+    "title": "History Learning Guide 67",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 67."
+  },
+  {
+    "id": 68,
+    "title": "Geography Learning Guide 68",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 68."
+  },
+  {
+    "id": 69,
+    "title": "Computer Science Learning Guide 69",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 69."
+  },
+  {
+    "id": 70,
+    "title": "Career Learning Guide 70",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 70."
+  },
+  {
+    "id": 71,
+    "title": "Mathematics Learning Guide 71",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 71."
+  },
+  {
+    "id": 72,
+    "title": "Science Learning Guide 72",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 72."
+  },
+  {
+    "id": 73,
+    "title": "Physics Learning Guide 73",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 73."
+  },
+  {
+    "id": 74,
+    "title": "Chemistry Learning Guide 74",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 74."
+  },
+  {
+    "id": 75,
+    "title": "Biology Learning Guide 75",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 75."
+  },
+  {
+    "id": 76,
+    "title": "English Learning Guide 76",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 76."
+  },
+  {
+    "id": 77,
+    "title": "History Learning Guide 77",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 77."
+  },
+  {
+    "id": 78,
+    "title": "Geography Learning Guide 78",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 78."
+  },
+  {
+    "id": 79,
+    "title": "Computer Science Learning Guide 79",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 79."
+  },
+  {
+    "id": 80,
+    "title": "Career Learning Guide 80",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 80."
+  },
+  {
+    "id": 81,
+    "title": "Mathematics Learning Guide 81",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 81."
+  },
+  {
+    "id": 82,
+    "title": "Science Learning Guide 82",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 82."
+  },
+  {
+    "id": 83,
+    "title": "Physics Learning Guide 83",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 83."
+  },
+  {
+    "id": 84,
+    "title": "Chemistry Learning Guide 84",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 84."
+  },
+  {
+    "id": 85,
+    "title": "Biology Learning Guide 85",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 85."
+  },
+  {
+    "id": 86,
+    "title": "English Learning Guide 86",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 86."
+  },
+  {
+    "id": 87,
+    "title": "History Learning Guide 87",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 87."
+  },
+  {
+    "id": 88,
+    "title": "Geography Learning Guide 88",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 88."
+  },
+  {
+    "id": 89,
+    "title": "Computer Science Learning Guide 89",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 89."
+  },
+  {
+    "id": 90,
+    "title": "Career Learning Guide 90",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 90."
+  },
+  {
+    "id": 91,
+    "title": "Mathematics Learning Guide 91",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 91."
+  },
+  {
+    "id": 92,
+    "title": "Science Learning Guide 92",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 92."
+  },
+  {
+    "id": 93,
+    "title": "Physics Learning Guide 93",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 93."
+  },
+  {
+    "id": 94,
+    "title": "Chemistry Learning Guide 94",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 94."
+  },
+  {
+    "id": 95,
+    "title": "Biology Learning Guide 95",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 95."
+  },
+  {
+    "id": 96,
+    "title": "English Learning Guide 96",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 96."
+  },
+  {
+    "id": 97,
+    "title": "History Learning Guide 97",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 97."
+  },
+  {
+    "id": 98,
+    "title": "Geography Learning Guide 98",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 98."
+  },
+  {
+    "id": 99,
+    "title": "Computer Science Learning Guide 99",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 99."
+  },
+  {
+    "id": 100,
+    "title": "Career Learning Guide 100",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 100."
+  },
+  {
+    "id": 101,
+    "title": "Mathematics Learning Guide 101",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 101."
+  },
+  {
+    "id": 102,
+    "title": "Science Learning Guide 102",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 102."
+  },
+  {
+    "id": 103,
+    "title": "Physics Learning Guide 103",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 103."
+  },
+  {
+    "id": 104,
+    "title": "Chemistry Learning Guide 104",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 104."
+  },
+  {
+    "id": 105,
+    "title": "Biology Learning Guide 105",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 105."
+  },
+  {
+    "id": 106,
+    "title": "English Learning Guide 106",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 106."
+  },
+  {
+    "id": 107,
+    "title": "History Learning Guide 107",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 107."
+  },
+  {
+    "id": 108,
+    "title": "Geography Learning Guide 108",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 108."
+  },
+  {
+    "id": 109,
+    "title": "Computer Science Learning Guide 109",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 109."
+  },
+  {
+    "id": 110,
+    "title": "Career Learning Guide 110",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 110."
+  },
+  {
+    "id": 111,
+    "title": "Mathematics Learning Guide 111",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 111."
+  },
+  {
+    "id": 112,
+    "title": "Science Learning Guide 112",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 112."
+  },
+  {
+    "id": 113,
+    "title": "Physics Learning Guide 113",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 113."
+  },
+  {
+    "id": 114,
+    "title": "Chemistry Learning Guide 114",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 114."
+  },
+  {
+    "id": 115,
+    "title": "Biology Learning Guide 115",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 115."
+  },
+  {
+    "id": 116,
+    "title": "English Learning Guide 116",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 116."
+  },
+  {
+    "id": 117,
+    "title": "History Learning Guide 117",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 117."
+  },
+  {
+    "id": 118,
+    "title": "Geography Learning Guide 118",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 118."
+  },
+  {
+    "id": 119,
+    "title": "Computer Science Learning Guide 119",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 119."
+  },
+  {
+    "id": 120,
+    "title": "Career Learning Guide 120",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 120."
+  },
+  {
+    "id": 121,
+    "title": "Mathematics Learning Guide 121",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 121."
+  },
+  {
+    "id": 122,
+    "title": "Science Learning Guide 122",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 122."
+  },
+  {
+    "id": 123,
+    "title": "Physics Learning Guide 123",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 123."
+  },
+  {
+    "id": 124,
+    "title": "Chemistry Learning Guide 124",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 124."
+  },
+  {
+    "id": 125,
+    "title": "Biology Learning Guide 125",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 125."
+  },
+  {
+    "id": 126,
+    "title": "English Learning Guide 126",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 126."
+  },
+  {
+    "id": 127,
+    "title": "History Learning Guide 127",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 127."
+  },
+  {
+    "id": 128,
+    "title": "Geography Learning Guide 128",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 128."
+  },
+  {
+    "id": 129,
+    "title": "Computer Science Learning Guide 129",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 129."
+  },
+  {
+    "id": 130,
+    "title": "Career Learning Guide 130",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 130."
+  },
+  {
+    "id": 131,
+    "title": "Mathematics Learning Guide 131",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 131."
+  },
+  {
+    "id": 132,
+    "title": "Science Learning Guide 132",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 132."
+  },
+  {
+    "id": 133,
+    "title": "Physics Learning Guide 133",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 133."
+  },
+  {
+    "id": 134,
+    "title": "Chemistry Learning Guide 134",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 134."
+  },
+  {
+    "id": 135,
+    "title": "Biology Learning Guide 135",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 135."
+  },
+  {
+    "id": 136,
+    "title": "English Learning Guide 136",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 136."
+  },
+  {
+    "id": 137,
+    "title": "History Learning Guide 137",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 137."
+  },
+  {
+    "id": 138,
+    "title": "Geography Learning Guide 138",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 138."
+  },
+  {
+    "id": 139,
+    "title": "Computer Science Learning Guide 139",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 139."
+  },
+  {
+    "id": 140,
+    "title": "Career Learning Guide 140",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 140."
+  },
+  {
+    "id": 141,
+    "title": "Mathematics Learning Guide 141",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 141."
+  },
+  {
+    "id": 142,
+    "title": "Science Learning Guide 142",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 142."
+  },
+  {
+    "id": 143,
+    "title": "Physics Learning Guide 143",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 143."
+  },
+  {
+    "id": 144,
+    "title": "Chemistry Learning Guide 144",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 144."
+  },
+  {
+    "id": 145,
+    "title": "Biology Learning Guide 145",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 145."
+  },
+  {
+    "id": 146,
+    "title": "English Learning Guide 146",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 146."
+  },
+  {
+    "id": 147,
+    "title": "History Learning Guide 147",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 147."
+  },
+  {
+    "id": 148,
+    "title": "Geography Learning Guide 148",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 148."
+  },
+  {
+    "id": 149,
+    "title": "Computer Science Learning Guide 149",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 149."
+  },
+  {
+    "id": 150,
+    "title": "Career Learning Guide 150",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 150."
+  },
+  {
+    "id": 151,
+    "title": "Mathematics Learning Guide 151",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 151."
+  },
+  {
+    "id": 152,
+    "title": "Science Learning Guide 152",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 152."
+  },
+  {
+    "id": 153,
+    "title": "Physics Learning Guide 153",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 153."
+  },
+  {
+    "id": 154,
+    "title": "Chemistry Learning Guide 154",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 154."
+  },
+  {
+    "id": 155,
+    "title": "Biology Learning Guide 155",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 155."
+  },
+  {
+    "id": 156,
+    "title": "English Learning Guide 156",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 156."
+  },
+  {
+    "id": 157,
+    "title": "History Learning Guide 157",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 157."
+  },
+  {
+    "id": 158,
+    "title": "Geography Learning Guide 158",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 158."
+  },
+  {
+    "id": 159,
+    "title": "Computer Science Learning Guide 159",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 159."
+  },
+  {
+    "id": 160,
+    "title": "Career Learning Guide 160",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 160."
+  },
+  {
+    "id": 161,
+    "title": "Mathematics Learning Guide 161",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 161."
+  },
+  {
+    "id": 162,
+    "title": "Science Learning Guide 162",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 162."
+  },
+  {
+    "id": 163,
+    "title": "Physics Learning Guide 163",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 163."
+  },
+  {
+    "id": 164,
+    "title": "Chemistry Learning Guide 164",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 164."
+  },
+  {
+    "id": 165,
+    "title": "Biology Learning Guide 165",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 165."
+  },
+  {
+    "id": 166,
+    "title": "English Learning Guide 166",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 166."
+  },
+  {
+    "id": 167,
+    "title": "History Learning Guide 167",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 167."
+  },
+  {
+    "id": 168,
+    "title": "Geography Learning Guide 168",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 168."
+  },
+  {
+    "id": 169,
+    "title": "Computer Science Learning Guide 169",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 169."
+  },
+  {
+    "id": 170,
+    "title": "Career Learning Guide 170",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 170."
+  },
+  {
+    "id": 171,
+    "title": "Mathematics Learning Guide 171",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 171."
+  },
+  {
+    "id": 172,
+    "title": "Science Learning Guide 172",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 172."
+  },
+  {
+    "id": 173,
+    "title": "Physics Learning Guide 173",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 173."
+  },
+  {
+    "id": 174,
+    "title": "Chemistry Learning Guide 174",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 174."
+  },
+  {
+    "id": 175,
+    "title": "Biology Learning Guide 175",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 175."
+  },
+  {
+    "id": 176,
+    "title": "English Learning Guide 176",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 176."
+  },
+  {
+    "id": 177,
+    "title": "History Learning Guide 177",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 177."
+  },
+  {
+    "id": 178,
+    "title": "Geography Learning Guide 178",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 178."
+  },
+  {
+    "id": 179,
+    "title": "Computer Science Learning Guide 179",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 179."
+  },
+  {
+    "id": 180,
+    "title": "Career Learning Guide 180",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 180."
+  },
+  {
+    "id": 181,
+    "title": "Mathematics Learning Guide 181",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 181."
+  },
+  {
+    "id": 182,
+    "title": "Science Learning Guide 182",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 182."
+  },
+  {
+    "id": 183,
+    "title": "Physics Learning Guide 183",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 183."
+  },
+  {
+    "id": 184,
+    "title": "Chemistry Learning Guide 184",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 184."
+  },
+  {
+    "id": 185,
+    "title": "Biology Learning Guide 185",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 185."
+  },
+  {
+    "id": 186,
+    "title": "English Learning Guide 186",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 186."
+  },
+  {
+    "id": 187,
+    "title": "History Learning Guide 187",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 187."
+  },
+  {
+    "id": 188,
+    "title": "Geography Learning Guide 188",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 188."
+  },
+  {
+    "id": 189,
+    "title": "Computer Science Learning Guide 189",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 189."
+  },
+  {
+    "id": 190,
+    "title": "Career Learning Guide 190",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 190."
+  },
+  {
+    "id": 191,
+    "title": "Mathematics Learning Guide 191",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 191."
+  },
+  {
+    "id": 192,
+    "title": "Science Learning Guide 192",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 192."
+  },
+  {
+    "id": 193,
+    "title": "Physics Learning Guide 193",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 193."
+  },
+  {
+    "id": 194,
+    "title": "Chemistry Learning Guide 194",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 194."
+  },
+  {
+    "id": 195,
+    "title": "Biology Learning Guide 195",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 195."
+  },
+  {
+    "id": 196,
+    "title": "English Learning Guide 196",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 196."
+  },
+  {
+    "id": 197,
+    "title": "History Learning Guide 197",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 197."
+  },
+  {
+    "id": 198,
+    "title": "Geography Learning Guide 198",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 198."
+  },
+  {
+    "id": 199,
+    "title": "Computer Science Learning Guide 199",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 199."
+  },
+  {
+    "id": 200,
+    "title": "Career Learning Guide 200",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 200."
+  },
+  {
+    "id": 201,
+    "title": "Mathematics Learning Guide 201",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 201."
+  },
+  {
+    "id": 202,
+    "title": "Science Learning Guide 202",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 202."
+  },
+  {
+    "id": 203,
+    "title": "Physics Learning Guide 203",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 203."
+  },
+  {
+    "id": 204,
+    "title": "Chemistry Learning Guide 204",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 204."
+  },
+  {
+    "id": 205,
+    "title": "Biology Learning Guide 205",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 205."
+  },
+  {
+    "id": 206,
+    "title": "English Learning Guide 206",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 206."
+  },
+  {
+    "id": 207,
+    "title": "History Learning Guide 207",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 207."
+  },
+  {
+    "id": 208,
+    "title": "Geography Learning Guide 208",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 208."
+  },
+  {
+    "id": 209,
+    "title": "Computer Science Learning Guide 209",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 209."
+  },
+  {
+    "id": 210,
+    "title": "Career Learning Guide 210",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 210."
+  },
+  {
+    "id": 211,
+    "title": "Mathematics Learning Guide 211",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 211."
+  },
+  {
+    "id": 212,
+    "title": "Science Learning Guide 212",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 212."
+  },
+  {
+    "id": 213,
+    "title": "Physics Learning Guide 213",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 213."
+  },
+  {
+    "id": 214,
+    "title": "Chemistry Learning Guide 214",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 214."
+  },
+  {
+    "id": 215,
+    "title": "Biology Learning Guide 215",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 215."
+  },
+  {
+    "id": 216,
+    "title": "English Learning Guide 216",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 216."
+  },
+  {
+    "id": 217,
+    "title": "History Learning Guide 217",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 217."
+  },
+  {
+    "id": 218,
+    "title": "Geography Learning Guide 218",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 218."
+  },
+  {
+    "id": 219,
+    "title": "Computer Science Learning Guide 219",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 219."
+  },
+  {
+    "id": 220,
+    "title": "Career Learning Guide 220",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 220."
+  },
+  {
+    "id": 221,
+    "title": "Mathematics Learning Guide 221",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 221."
+  },
+  {
+    "id": 222,
+    "title": "Science Learning Guide 222",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 222."
+  },
+  {
+    "id": 223,
+    "title": "Physics Learning Guide 223",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 223."
+  },
+  {
+    "id": 224,
+    "title": "Chemistry Learning Guide 224",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 224."
+  },
+  {
+    "id": 225,
+    "title": "Biology Learning Guide 225",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 225."
+  },
+  {
+    "id": 226,
+    "title": "English Learning Guide 226",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 226."
+  },
+  {
+    "id": 227,
+    "title": "History Learning Guide 227",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 227."
+  },
+  {
+    "id": 228,
+    "title": "Geography Learning Guide 228",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 228."
+  },
+  {
+    "id": 229,
+    "title": "Computer Science Learning Guide 229",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 229."
+  },
+  {
+    "id": 230,
+    "title": "Career Learning Guide 230",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 230."
+  },
+  {
+    "id": 231,
+    "title": "Mathematics Learning Guide 231",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 231."
+  },
+  {
+    "id": 232,
+    "title": "Science Learning Guide 232",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 232."
+  },
+  {
+    "id": 233,
+    "title": "Physics Learning Guide 233",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 233."
+  },
+  {
+    "id": 234,
+    "title": "Chemistry Learning Guide 234",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 234."
+  },
+  {
+    "id": 235,
+    "title": "Biology Learning Guide 235",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 235."
+  },
+  {
+    "id": 236,
+    "title": "English Learning Guide 236",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 236."
+  },
+  {
+    "id": 237,
+    "title": "History Learning Guide 237",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 237."
+  },
+  {
+    "id": 238,
+    "title": "Geography Learning Guide 238",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 238."
+  },
+  {
+    "id": 239,
+    "title": "Computer Science Learning Guide 239",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 239."
+  },
+  {
+    "id": 240,
+    "title": "Career Learning Guide 240",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 240."
+  },
+  {
+    "id": 241,
+    "title": "Mathematics Learning Guide 241",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 241."
+  },
+  {
+    "id": 242,
+    "title": "Science Learning Guide 242",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 242."
+  },
+  {
+    "id": 243,
+    "title": "Physics Learning Guide 243",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 243."
+  },
+  {
+    "id": 244,
+    "title": "Chemistry Learning Guide 244",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 244."
+  },
+  {
+    "id": 245,
+    "title": "Biology Learning Guide 245",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 245."
+  },
+  {
+    "id": 246,
+    "title": "English Learning Guide 246",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 246."
+  },
+  {
+    "id": 247,
+    "title": "History Learning Guide 247",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 247."
+  },
+  {
+    "id": 248,
+    "title": "Geography Learning Guide 248",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 248."
+  },
+  {
+    "id": 249,
+    "title": "Computer Science Learning Guide 249",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 249."
+  },
+  {
+    "id": 250,
+    "title": "Career Learning Guide 250",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 250."
+  },
+  {
+    "id": 251,
+    "title": "Mathematics Learning Guide 251",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 251."
+  },
+  {
+    "id": 252,
+    "title": "Science Learning Guide 252",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 252."
+  },
+  {
+    "id": 253,
+    "title": "Physics Learning Guide 253",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 253."
+  },
+  {
+    "id": 254,
+    "title": "Chemistry Learning Guide 254",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 254."
+  },
+  {
+    "id": 255,
+    "title": "Biology Learning Guide 255",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 255."
+  },
+  {
+    "id": 256,
+    "title": "English Learning Guide 256",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 256."
+  },
+  {
+    "id": 257,
+    "title": "History Learning Guide 257",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 257."
+  },
+  {
+    "id": 258,
+    "title": "Geography Learning Guide 258",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 258."
+  },
+  {
+    "id": 259,
+    "title": "Computer Science Learning Guide 259",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 259."
+  },
+  {
+    "id": 260,
+    "title": "Career Learning Guide 260",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 260."
+  },
+  {
+    "id": 261,
+    "title": "Mathematics Learning Guide 261",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 261."
+  },
+  {
+    "id": 262,
+    "title": "Science Learning Guide 262",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 262."
+  },
+  {
+    "id": 263,
+    "title": "Physics Learning Guide 263",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 263."
+  },
+  {
+    "id": 264,
+    "title": "Chemistry Learning Guide 264",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 264."
+  },
+  {
+    "id": 265,
+    "title": "Biology Learning Guide 265",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 265."
+  },
+  {
+    "id": 266,
+    "title": "English Learning Guide 266",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 266."
+  },
+  {
+    "id": 267,
+    "title": "History Learning Guide 267",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 267."
+  },
+  {
+    "id": 268,
+    "title": "Geography Learning Guide 268",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 268."
+  },
+  {
+    "id": 269,
+    "title": "Computer Science Learning Guide 269",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 269."
+  },
+  {
+    "id": 270,
+    "title": "Career Learning Guide 270",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 270."
+  },
+  {
+    "id": 271,
+    "title": "Mathematics Learning Guide 271",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 271."
+  },
+  {
+    "id": 272,
+    "title": "Science Learning Guide 272",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 272."
+  },
+  {
+    "id": 273,
+    "title": "Physics Learning Guide 273",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 273."
+  },
+  {
+    "id": 274,
+    "title": "Chemistry Learning Guide 274",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 274."
+  },
+  {
+    "id": 275,
+    "title": "Biology Learning Guide 275",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 275."
+  },
+  {
+    "id": 276,
+    "title": "English Learning Guide 276",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 276."
+  },
+  {
+    "id": 277,
+    "title": "History Learning Guide 277",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 277."
+  },
+  {
+    "id": 278,
+    "title": "Geography Learning Guide 278",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 278."
+  },
+  {
+    "id": 279,
+    "title": "Computer Science Learning Guide 279",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 279."
+  },
+  {
+    "id": 280,
+    "title": "Career Learning Guide 280",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 280."
+  },
+  {
+    "id": 281,
+    "title": "Mathematics Learning Guide 281",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 281."
+  },
+  {
+    "id": 282,
+    "title": "Science Learning Guide 282",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 282."
+  },
+  {
+    "id": 283,
+    "title": "Physics Learning Guide 283",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 283."
+  },
+  {
+    "id": 284,
+    "title": "Chemistry Learning Guide 284",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 284."
+  },
+  {
+    "id": 285,
+    "title": "Biology Learning Guide 285",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 285."
+  },
+  {
+    "id": 286,
+    "title": "English Learning Guide 286",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 286."
+  },
+  {
+    "id": 287,
+    "title": "History Learning Guide 287",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 287."
+  },
+  {
+    "id": 288,
+    "title": "Geography Learning Guide 288",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 288."
+  },
+  {
+    "id": 289,
+    "title": "Computer Science Learning Guide 289",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 289."
+  },
+  {
+    "id": 290,
+    "title": "Career Learning Guide 290",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 290."
+  },
+  {
+    "id": 291,
+    "title": "Mathematics Learning Guide 291",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 291."
+  },
+  {
+    "id": 292,
+    "title": "Science Learning Guide 292",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 292."
+  },
+  {
+    "id": 293,
+    "title": "Physics Learning Guide 293",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 293."
+  },
+  {
+    "id": 294,
+    "title": "Chemistry Learning Guide 294",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 294."
+  },
+  {
+    "id": 295,
+    "title": "Biology Learning Guide 295",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 295."
+  },
+  {
+    "id": 296,
+    "title": "English Learning Guide 296",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 296."
+  },
+  {
+    "id": 297,
+    "title": "History Learning Guide 297",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 297."
+  },
+  {
+    "id": 298,
+    "title": "Geography Learning Guide 298",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 298."
+  },
+  {
+    "id": 299,
+    "title": "Computer Science Learning Guide 299",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 299."
+  },
+  {
+    "id": 300,
+    "title": "Career Learning Guide 300",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 300."
+  },
+  {
+    "id": 301,
+    "title": "Mathematics Learning Guide 301",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 301."
+  },
+  {
+    "id": 302,
+    "title": "Science Learning Guide 302",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 302."
+  },
+  {
+    "id": 303,
+    "title": "Physics Learning Guide 303",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 303."
+  },
+  {
+    "id": 304,
+    "title": "Chemistry Learning Guide 304",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 304."
+  },
+  {
+    "id": 305,
+    "title": "Biology Learning Guide 305",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 305."
+  },
+  {
+    "id": 306,
+    "title": "English Learning Guide 306",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 306."
+  },
+  {
+    "id": 307,
+    "title": "History Learning Guide 307",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 307."
+  },
+  {
+    "id": 308,
+    "title": "Geography Learning Guide 308",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 308."
+  },
+  {
+    "id": 309,
+    "title": "Computer Science Learning Guide 309",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 309."
+  },
+  {
+    "id": 310,
+    "title": "Career Learning Guide 310",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 310."
+  },
+  {
+    "id": 311,
+    "title": "Mathematics Learning Guide 311",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 311."
+  },
+  {
+    "id": 312,
+    "title": "Science Learning Guide 312",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 312."
+  },
+  {
+    "id": 313,
+    "title": "Physics Learning Guide 313",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 313."
+  },
+  {
+    "id": 314,
+    "title": "Chemistry Learning Guide 314",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 314."
+  },
+  {
+    "id": 315,
+    "title": "Biology Learning Guide 315",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 315."
+  },
+  {
+    "id": 316,
+    "title": "English Learning Guide 316",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 316."
+  },
+  {
+    "id": 317,
+    "title": "History Learning Guide 317",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 317."
+  },
+  {
+    "id": 318,
+    "title": "Geography Learning Guide 318",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 318."
+  },
+  {
+    "id": 319,
+    "title": "Computer Science Learning Guide 319",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 319."
+  },
+  {
+    "id": 320,
+    "title": "Career Learning Guide 320",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 320."
+  },
+  {
+    "id": 321,
+    "title": "Mathematics Learning Guide 321",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 321."
+  },
+  {
+    "id": 322,
+    "title": "Science Learning Guide 322",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 322."
+  },
+  {
+    "id": 323,
+    "title": "Physics Learning Guide 323",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 323."
+  },
+  {
+    "id": 324,
+    "title": "Chemistry Learning Guide 324",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 324."
+  },
+  {
+    "id": 325,
+    "title": "Biology Learning Guide 325",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 325."
+  },
+  {
+    "id": 326,
+    "title": "English Learning Guide 326",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 326."
+  },
+  {
+    "id": 327,
+    "title": "History Learning Guide 327",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 327."
+  },
+  {
+    "id": 328,
+    "title": "Geography Learning Guide 328",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 328."
+  },
+  {
+    "id": 329,
+    "title": "Computer Science Learning Guide 329",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 329."
+  },
+  {
+    "id": 330,
+    "title": "Career Learning Guide 330",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 330."
+  },
+  {
+    "id": 331,
+    "title": "Mathematics Learning Guide 331",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 331."
+  },
+  {
+    "id": 332,
+    "title": "Science Learning Guide 332",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 332."
+  },
+  {
+    "id": 333,
+    "title": "Physics Learning Guide 333",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 333."
+  },
+  {
+    "id": 334,
+    "title": "Chemistry Learning Guide 334",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 334."
+  },
+  {
+    "id": 335,
+    "title": "Biology Learning Guide 335",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 335."
+  },
+  {
+    "id": 336,
+    "title": "English Learning Guide 336",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 336."
+  },
+  {
+    "id": 337,
+    "title": "History Learning Guide 337",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 337."
+  },
+  {
+    "id": 338,
+    "title": "Geography Learning Guide 338",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 338."
+  },
+  {
+    "id": 339,
+    "title": "Computer Science Learning Guide 339",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 339."
+  },
+  {
+    "id": 340,
+    "title": "Career Learning Guide 340",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 340."
+  },
+  {
+    "id": 341,
+    "title": "Mathematics Learning Guide 341",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 341."
+  },
+  {
+    "id": 342,
+    "title": "Science Learning Guide 342",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 342."
+  },
+  {
+    "id": 343,
+    "title": "Physics Learning Guide 343",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 343."
+  },
+  {
+    "id": 344,
+    "title": "Chemistry Learning Guide 344",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 344."
+  },
+  {
+    "id": 345,
+    "title": "Biology Learning Guide 345",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 345."
+  },
+  {
+    "id": 346,
+    "title": "English Learning Guide 346",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 346."
+  },
+  {
+    "id": 347,
+    "title": "History Learning Guide 347",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 347."
+  },
+  {
+    "id": 348,
+    "title": "Geography Learning Guide 348",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 348."
+  },
+  {
+    "id": 349,
+    "title": "Computer Science Learning Guide 349",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 349."
+  },
+  {
+    "id": 350,
+    "title": "Career Learning Guide 350",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 350."
+  },
+  {
+    "id": 351,
+    "title": "Mathematics Learning Guide 351",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 351."
+  },
+  {
+    "id": 352,
+    "title": "Science Learning Guide 352",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 352."
+  },
+  {
+    "id": 353,
+    "title": "Physics Learning Guide 353",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 353."
+  },
+  {
+    "id": 354,
+    "title": "Chemistry Learning Guide 354",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 354."
+  },
+  {
+    "id": 355,
+    "title": "Biology Learning Guide 355",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 355."
+  },
+  {
+    "id": 356,
+    "title": "English Learning Guide 356",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 356."
+  },
+  {
+    "id": 357,
+    "title": "History Learning Guide 357",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 357."
+  },
+  {
+    "id": 358,
+    "title": "Geography Learning Guide 358",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 358."
+  },
+  {
+    "id": 359,
+    "title": "Computer Science Learning Guide 359",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 359."
+  },
+  {
+    "id": 360,
+    "title": "Career Learning Guide 360",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 360."
+  },
+  {
+    "id": 361,
+    "title": "Mathematics Learning Guide 361",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 361."
+  },
+  {
+    "id": 362,
+    "title": "Science Learning Guide 362",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 362."
+  },
+  {
+    "id": 363,
+    "title": "Physics Learning Guide 363",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 363."
+  },
+  {
+    "id": 364,
+    "title": "Chemistry Learning Guide 364",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 364."
+  },
+  {
+    "id": 365,
+    "title": "Biology Learning Guide 365",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 365."
+  },
+  {
+    "id": 366,
+    "title": "English Learning Guide 366",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 366."
+  },
+  {
+    "id": 367,
+    "title": "History Learning Guide 367",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 367."
+  },
+  {
+    "id": 368,
+    "title": "Geography Learning Guide 368",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 368."
+  },
+  {
+    "id": 369,
+    "title": "Computer Science Learning Guide 369",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 369."
+  },
+  {
+    "id": 370,
+    "title": "Career Learning Guide 370",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 370."
+  },
+  {
+    "id": 371,
+    "title": "Mathematics Learning Guide 371",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 371."
+  },
+  {
+    "id": 372,
+    "title": "Science Learning Guide 372",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 372."
+  },
+  {
+    "id": 373,
+    "title": "Physics Learning Guide 373",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 373."
+  },
+  {
+    "id": 374,
+    "title": "Chemistry Learning Guide 374",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 374."
+  },
+  {
+    "id": 375,
+    "title": "Biology Learning Guide 375",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 375."
+  },
+  {
+    "id": 376,
+    "title": "English Learning Guide 376",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 376."
+  },
+  {
+    "id": 377,
+    "title": "History Learning Guide 377",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 377."
+  },
+  {
+    "id": 378,
+    "title": "Geography Learning Guide 378",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 378."
+  },
+  {
+    "id": 379,
+    "title": "Computer Science Learning Guide 379",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 379."
+  },
+  {
+    "id": 380,
+    "title": "Career Learning Guide 380",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 380."
+  },
+  {
+    "id": 381,
+    "title": "Mathematics Learning Guide 381",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 381."
+  },
+  {
+    "id": 382,
+    "title": "Science Learning Guide 382",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 382."
+  },
+  {
+    "id": 383,
+    "title": "Physics Learning Guide 383",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 383."
+  },
+  {
+    "id": 384,
+    "title": "Chemistry Learning Guide 384",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 384."
+  },
+  {
+    "id": 385,
+    "title": "Biology Learning Guide 385",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 385."
+  },
+  {
+    "id": 386,
+    "title": "English Learning Guide 386",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 386."
+  },
+  {
+    "id": 387,
+    "title": "History Learning Guide 387",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 387."
+  },
+  {
+    "id": 388,
+    "title": "Geography Learning Guide 388",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 388."
+  },
+  {
+    "id": 389,
+    "title": "Computer Science Learning Guide 389",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 389."
+  },
+  {
+    "id": 390,
+    "title": "Career Learning Guide 390",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 390."
+  },
+  {
+    "id": 391,
+    "title": "Mathematics Learning Guide 391",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 391."
+  },
+  {
+    "id": 392,
+    "title": "Science Learning Guide 392",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 392."
+  },
+  {
+    "id": 393,
+    "title": "Physics Learning Guide 393",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 393."
+  },
+  {
+    "id": 394,
+    "title": "Chemistry Learning Guide 394",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 394."
+  },
+  {
+    "id": 395,
+    "title": "Biology Learning Guide 395",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 395."
+  },
+  {
+    "id": 396,
+    "title": "English Learning Guide 396",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 396."
+  },
+  {
+    "id": 397,
+    "title": "History Learning Guide 397",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 397."
+  },
+  {
+    "id": 398,
+    "title": "Geography Learning Guide 398",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 398."
+  },
+  {
+    "id": 399,
+    "title": "Computer Science Learning Guide 399",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 399."
+  },
+  {
+    "id": 400,
+    "title": "Career Learning Guide 400",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 400."
+  },
+  {
+    "id": 401,
+    "title": "Mathematics Learning Guide 401",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 401."
+  },
+  {
+    "id": 402,
+    "title": "Science Learning Guide 402",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 402."
+  },
+  {
+    "id": 403,
+    "title": "Physics Learning Guide 403",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 403."
+  },
+  {
+    "id": 404,
+    "title": "Chemistry Learning Guide 404",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 404."
+  },
+  {
+    "id": 405,
+    "title": "Biology Learning Guide 405",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 405."
+  },
+  {
+    "id": 406,
+    "title": "English Learning Guide 406",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 406."
+  },
+  {
+    "id": 407,
+    "title": "History Learning Guide 407",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 407."
+  },
+  {
+    "id": 408,
+    "title": "Geography Learning Guide 408",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 408."
+  },
+  {
+    "id": 409,
+    "title": "Computer Science Learning Guide 409",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 409."
+  },
+  {
+    "id": 410,
+    "title": "Career Learning Guide 410",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 410."
+  },
+  {
+    "id": 411,
+    "title": "Mathematics Learning Guide 411",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 411."
+  },
+  {
+    "id": 412,
+    "title": "Science Learning Guide 412",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 412."
+  },
+  {
+    "id": 413,
+    "title": "Physics Learning Guide 413",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 413."
+  },
+  {
+    "id": 414,
+    "title": "Chemistry Learning Guide 414",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 414."
+  },
+  {
+    "id": 415,
+    "title": "Biology Learning Guide 415",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 415."
+  },
+  {
+    "id": 416,
+    "title": "English Learning Guide 416",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 416."
+  },
+  {
+    "id": 417,
+    "title": "History Learning Guide 417",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 417."
+  },
+  {
+    "id": 418,
+    "title": "Geography Learning Guide 418",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 418."
+  },
+  {
+    "id": 419,
+    "title": "Computer Science Learning Guide 419",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 419."
+  },
+  {
+    "id": 420,
+    "title": "Career Learning Guide 420",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 420."
+  },
+  {
+    "id": 421,
+    "title": "Mathematics Learning Guide 421",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 421."
+  },
+  {
+    "id": 422,
+    "title": "Science Learning Guide 422",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 422."
+  },
+  {
+    "id": 423,
+    "title": "Physics Learning Guide 423",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 423."
+  },
+  {
+    "id": 424,
+    "title": "Chemistry Learning Guide 424",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 424."
+  },
+  {
+    "id": 425,
+    "title": "Biology Learning Guide 425",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 425."
+  },
+  {
+    "id": 426,
+    "title": "English Learning Guide 426",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 426."
+  },
+  {
+    "id": 427,
+    "title": "History Learning Guide 427",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 427."
+  },
+  {
+    "id": 428,
+    "title": "Geography Learning Guide 428",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 428."
+  },
+  {
+    "id": 429,
+    "title": "Computer Science Learning Guide 429",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 429."
+  },
+  {
+    "id": 430,
+    "title": "Career Learning Guide 430",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 430."
+  },
+  {
+    "id": 431,
+    "title": "Mathematics Learning Guide 431",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 431."
+  },
+  {
+    "id": 432,
+    "title": "Science Learning Guide 432",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 432."
+  },
+  {
+    "id": 433,
+    "title": "Physics Learning Guide 433",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 433."
+  },
+  {
+    "id": 434,
+    "title": "Chemistry Learning Guide 434",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 434."
+  },
+  {
+    "id": 435,
+    "title": "Biology Learning Guide 435",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 435."
+  },
+  {
+    "id": 436,
+    "title": "English Learning Guide 436",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 436."
+  },
+  {
+    "id": 437,
+    "title": "History Learning Guide 437",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 437."
+  },
+  {
+    "id": 438,
+    "title": "Geography Learning Guide 438",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 438."
+  },
+  {
+    "id": 439,
+    "title": "Computer Science Learning Guide 439",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 439."
+  },
+  {
+    "id": 440,
+    "title": "Career Learning Guide 440",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 440."
+  },
+  {
+    "id": 441,
+    "title": "Mathematics Learning Guide 441",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 441."
+  },
+  {
+    "id": 442,
+    "title": "Science Learning Guide 442",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 442."
+  },
+  {
+    "id": 443,
+    "title": "Physics Learning Guide 443",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 443."
+  },
+  {
+    "id": 444,
+    "title": "Chemistry Learning Guide 444",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 444."
+  },
+  {
+    "id": 445,
+    "title": "Biology Learning Guide 445",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 445."
+  },
+  {
+    "id": 446,
+    "title": "English Learning Guide 446",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 446."
+  },
+  {
+    "id": 447,
+    "title": "History Learning Guide 447",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 447."
+  },
+  {
+    "id": 448,
+    "title": "Geography Learning Guide 448",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 448."
+  },
+  {
+    "id": 449,
+    "title": "Computer Science Learning Guide 449",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 449."
+  },
+  {
+    "id": 450,
+    "title": "Career Learning Guide 450",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 450."
+  },
+  {
+    "id": 451,
+    "title": "Mathematics Learning Guide 451",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 451."
+  },
+  {
+    "id": 452,
+    "title": "Science Learning Guide 452",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 452."
+  },
+  {
+    "id": 453,
+    "title": "Physics Learning Guide 453",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 453."
+  },
+  {
+    "id": 454,
+    "title": "Chemistry Learning Guide 454",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 454."
+  },
+  {
+    "id": 455,
+    "title": "Biology Learning Guide 455",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 455."
+  },
+  {
+    "id": 456,
+    "title": "English Learning Guide 456",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 456."
+  },
+  {
+    "id": 457,
+    "title": "History Learning Guide 457",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 457."
+  },
+  {
+    "id": 458,
+    "title": "Geography Learning Guide 458",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 458."
+  },
+  {
+    "id": 459,
+    "title": "Computer Science Learning Guide 459",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 459."
+  },
+  {
+    "id": 460,
+    "title": "Career Learning Guide 460",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 460."
+  },
+  {
+    "id": 461,
+    "title": "Mathematics Learning Guide 461",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 461."
+  },
+  {
+    "id": 462,
+    "title": "Science Learning Guide 462",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 462."
+  },
+  {
+    "id": 463,
+    "title": "Physics Learning Guide 463",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 463."
+  },
+  {
+    "id": 464,
+    "title": "Chemistry Learning Guide 464",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 464."
+  },
+  {
+    "id": 465,
+    "title": "Biology Learning Guide 465",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 465."
+  },
+  {
+    "id": 466,
+    "title": "English Learning Guide 466",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 466."
+  },
+  {
+    "id": 467,
+    "title": "History Learning Guide 467",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 467."
+  },
+  {
+    "id": 468,
+    "title": "Geography Learning Guide 468",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 468."
+  },
+  {
+    "id": 469,
+    "title": "Computer Science Learning Guide 469",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 469."
+  },
+  {
+    "id": 470,
+    "title": "Career Learning Guide 470",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 470."
+  },
+  {
+    "id": 471,
+    "title": "Mathematics Learning Guide 471",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 471."
+  },
+  {
+    "id": 472,
+    "title": "Science Learning Guide 472",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 472."
+  },
+  {
+    "id": 473,
+    "title": "Physics Learning Guide 473",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 473."
+  },
+  {
+    "id": 474,
+    "title": "Chemistry Learning Guide 474",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 474."
+  },
+  {
+    "id": 475,
+    "title": "Biology Learning Guide 475",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 475."
+  },
+  {
+    "id": 476,
+    "title": "English Learning Guide 476",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 476."
+  },
+  {
+    "id": 477,
+    "title": "History Learning Guide 477",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 477."
+  },
+  {
+    "id": 478,
+    "title": "Geography Learning Guide 478",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 478."
+  },
+  {
+    "id": 479,
+    "title": "Computer Science Learning Guide 479",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 479."
+  },
+  {
+    "id": 480,
+    "title": "Career Learning Guide 480",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 480."
+  },
+  {
+    "id": 481,
+    "title": "Mathematics Learning Guide 481",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 481."
+  },
+  {
+    "id": 482,
+    "title": "Science Learning Guide 482",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 482."
+  },
+  {
+    "id": 483,
+    "title": "Physics Learning Guide 483",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 483."
+  },
+  {
+    "id": 484,
+    "title": "Chemistry Learning Guide 484",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 484."
+  },
+  {
+    "id": 485,
+    "title": "Biology Learning Guide 485",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 485."
+  },
+  {
+    "id": 486,
+    "title": "English Learning Guide 486",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 486."
+  },
+  {
+    "id": 487,
+    "title": "History Learning Guide 487",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 487."
+  },
+  {
+    "id": 488,
+    "title": "Geography Learning Guide 488",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 488."
+  },
+  {
+    "id": 489,
+    "title": "Computer Science Learning Guide 489",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 489."
+  },
+  {
+    "id": 490,
+    "title": "Career Learning Guide 490",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 490."
+  },
+  {
+    "id": 491,
+    "title": "Mathematics Learning Guide 491",
+    "category": "Mathematics",
+    "summary": "Essential concepts and study guidance for mathematics.",
+    "content": "This article discusses important topics in mathematics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 491."
+  },
+  {
+    "id": 492,
+    "title": "Science Learning Guide 492",
+    "category": "Science",
+    "summary": "Essential concepts and study guidance for science.",
+    "content": "This article discusses important topics in science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 492."
+  },
+  {
+    "id": 493,
+    "title": "Physics Learning Guide 493",
+    "category": "Physics",
+    "summary": "Essential concepts and study guidance for physics.",
+    "content": "This article discusses important topics in physics. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 493."
+  },
+  {
+    "id": 494,
+    "title": "Chemistry Learning Guide 494",
+    "category": "Chemistry",
+    "summary": "Essential concepts and study guidance for chemistry.",
+    "content": "This article discusses important topics in chemistry. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 494."
+  },
+  {
+    "id": 495,
+    "title": "Biology Learning Guide 495",
+    "category": "Biology",
+    "summary": "Essential concepts and study guidance for biology.",
+    "content": "This article discusses important topics in biology. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 495."
+  },
+  {
+    "id": 496,
+    "title": "English Learning Guide 496",
+    "category": "English",
+    "summary": "Essential concepts and study guidance for english.",
+    "content": "This article discusses important topics in english. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 496."
+  },
+  {
+    "id": 497,
+    "title": "History Learning Guide 497",
+    "category": "History",
+    "summary": "Essential concepts and study guidance for history.",
+    "content": "This article discusses important topics in history. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 497."
+  },
+  {
+    "id": 498,
+    "title": "Geography Learning Guide 498",
+    "category": "Geography",
+    "summary": "Essential concepts and study guidance for geography.",
+    "content": "This article discusses important topics in geography. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 498."
+  },
+  {
+    "id": 499,
+    "title": "Computer Science Learning Guide 499",
+    "category": "Computer Science",
+    "summary": "Essential concepts and study guidance for computer science.",
+    "content": "This article discusses important topics in computer science. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 499."
+  },
+  {
+    "id": 500,
+    "title": "Career Learning Guide 500",
+    "category": "Career",
+    "summary": "Essential concepts and study guidance for career.",
+    "content": "This article discusses important topics in career. Students can improve understanding through regular practice, note taking, revision, and application of concepts. Article number 500."
+  }
+]
