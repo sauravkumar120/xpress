@@ -8,4 +8,4 @@ fetch('articles.json').then(r=>r.json()).then(data=>{
 const a=data.find(x=>String(x.id)===id);
 document.getElementById('article').innerHTML=`<h1>${a.title}</h1><p><b>${a.category}</b></p><p>${a.content}</p>`;
 });
-</script></body></html>
+</script></body></html> 
